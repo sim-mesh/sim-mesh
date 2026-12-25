@@ -1918,8 +1918,9 @@ descriptor 0 holds T a second each time it is typed at.
   to the datasheet's one point, not a measured waterfall; fading, when asked
   for, is slow and Gaussian with a spread and a coherence time not yet
   fitted to anything, and fast fading one Rician draw per frame; there is no
-  multipath within a frame, no antenna pattern and no noise floor but the
-  thermal one. On real ground a pair's loss is P.1812's
+  multipath within a frame and no noise floor but the thermal one; an
+  antenna's pattern is five catalogue figures (peak gain, beamwidths, tilt,
+  floor), not a measured pattern. On real ground a pair's loss is P.1812's
   statistical figure at 50 % of time and 90 % of locations (or the
   geodata's `loc_pct`), not a measurement of that path. See
   [`ether/INTERNALS.md`](ether/INTERNALS.md) for what the medium does
@@ -1947,8 +1948,8 @@ ether uses is to be held against a measurement on real boards, kept as a
 regression check, and what gets modelled next goes in this order: capture,
 wrong sync word, deafness while retuning, occupancy, the noise sum, the
 error curve's waterfall and fading's spread and coherence time measured.
-Multipath, antenna patterns and clock drift come after all of those, if at
-all; past that point the cost grows and the answers do not change.
+Multipath and measured antenna patterns come after all of those, if at all;
+past that point the cost grows and the answers do not change.
 
 ## Still to build
 
